@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Organise tes tâches avec 3 priorités par jour et un minuteur Pomodoro, sans interruption.">
+  <meta name="theme-color" content="#edf1ec" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1a201e" media="(prefers-color-scheme: dark)">
+  <title>Ma journée focus</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#view">Aller au contenu</a>
+
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Menu principal">
+      <a class="brand" href="#today">
+        <img src="favicon.svg" alt="" width="28" height="28">
+        <span>Ma journée focus</span>
+      </a>
+      <nav class="nav" id="nav"></nav>
+      <div class="sidebar-foot">
+        <a class="timer-badge" id="sidebar-timer" href="#today" hidden></a>
+        <a class="nav-link" id="guide-link" href="guide.html" target="_blank" rel="noopener"><span>Guide d'utilisation</span></a>
+        <p class="muted small">Tes données restent dans ce navigateur.</p>
+      </div>
+    </aside>
+    <div class="backdrop" id="backdrop"></div>
+
+    <div class="main-col">
+      <header class="topbar">
+        <button type="button" class="btn btn-ghost btn-icon" id="menu-toggle" aria-label="Ouvrir le menu" aria-controls="sidebar" aria-expanded="false"></button>
+        <span class="topbar-title" id="topbar-title"></span>
+        <a class="timer-badge" id="topbar-timer" href="#today" hidden></a>
+      </header>
+      <main class="view" id="view" tabindex="-1">
+        <noscript><p class="panel">Cette application a besoin de JavaScript pour fonctionner.</p></noscript>
+      </main>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
